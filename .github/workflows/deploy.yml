@@ -48,6 +48,9 @@ jobs:
         working-directory: portfolio
         run: pnpm build
 
+      - name: Add .nojekyll marker
+        run: touch portfolio/out/.nojekyll
+
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
